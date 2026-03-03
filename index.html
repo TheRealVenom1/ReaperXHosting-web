@@ -3,91 +3,78 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ReaperXHosting | The Ultimate Power</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
-    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <title>ReaperXHosting | Professional Hosting</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        /* كود التصميم - عشان يظهر الألوان والخلفية */
+        :root { --red: #ff0000; --black: #050505; --card: rgba(20, 20, 20, 0.9); }
+        body {
+            background: var(--black) url('https://i.ibb.co/M595QLsc/file-000000001eb0720a8d90c1f03fafcfd4.png') no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+            font-family: 'Rajdhani', sans-serif;
+            margin: 0; padding: 0;
+        }
+        .overlay { background: rgba(0,0,0,0.75); position: fixed; top:0; left:0; width:100%; height:100%; z-index:-1; }
+        nav { display: flex; justify-content: space-between; padding: 20px 8%; background: rgba(0,0,0,0.9); border-bottom: 2px solid var(--red); align-items: center; }
+        .logo { font-family: 'Orbitron'; font-size: 24px; font-weight: bold; }
+        .logo span { color: var(--red); text-shadow: 0 0 10px var(--red); }
+        .nav-links { list-style: none; display: flex; gap: 20px; }
+        .nav-links a { color: white; text-decoration: none; font-weight: bold; text-transform: uppercase; }
+        .hero { text-align: center; padding: 100px 20px; }
+        .hero h1 { font-family: 'Orbitron'; font-size: 3.5rem; text-shadow: 0 0 20px var(--red); margin-bottom: 10px; }
+        .services { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 50px 5%; }
+        .card { background: var(--card); border: 1px solid #333; padding: 30px; width: 300px; border-radius: 10px; text-align: center; transition: 0.3s; }
+        .card:hover { border-color: var(--red); transform: translateY(-10px); box-shadow: 0 0 20px rgba(255,0,0,0.2); }
+        .card h3 { color: var(--red); font-family: 'Orbitron'; margin-bottom: 15px; }
+        .btn { display: inline-block; padding: 10px 25px; background: var(--red); color: white; text-decoration: none; border-radius: 5px; margin-top: 20px; font-weight: bold; box-shadow: 0 0 10px var(--red); }
+        .stats { display: flex; justify-content: space-around; background: var(--red); padding: 40px; margin-top: 50px; text-align: center; }
+        .stat-item h2 { font-family: 'Orbitron'; margin: 0; }
+        footer { padding: 30px; text-align: center; background: #000; font-size: 14px; border-top: 1px solid #222; }
+    </style>
 </head>
 <body>
-
-    <div class="overlay-gradient"></div>
-
-    <nav class="navbar">
+    <div class="overlay"></div>
+    <nav>
         <div class="logo">REAPER<span>X</span></div>
         <ul class="nav-links">
-            <li><a href="#" class="active">Home</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#">Panel</a></li>
-            <li><a href="https://discord.gg/evpQe8HTWH" class="discord-link"><i class="fab fa-discord"></i> Discord</a></li>
+            <li><a href="#">Home</a></li>
+            <li><a href="https://discord.gg/evpQe8HTWH">Discord</a></li>
         </ul>
     </nav>
 
     <header class="hero">
-        <div class="hero-container">
-            <h1 class="main-title">UNLEASH THE BEAST</h1>
-            <p class="subtitle">High-Performance Hosting for Node.js, Python, and Minecraft. Built for speed, secured by Reapers.</p>
-            <div class="hero-btns">
-                <a href="#services" class="btn-glow">VIEW PLANS</a>
-                <a href="https://discord.gg/evpQe8HTWH" class="btn-outline">JOIN COMMUNITY</a>
-            </div>
-        </div>
+        <h1>UNLEASH THE BEAST</h1>
+        <p>Premium Hosting for Node.js, Python, & Minecraft Servers</p>
+        <a href="#services" class="btn">VIEW SERVICES</a>
     </header>
 
-    <section id="services" class="services-grid">
-        <h2 class="section-title">OUR SERVICES</h2>
-        
-        <div class="grid-container">
-            <div class="service-card">
-                <div class="card-icon">JS</div>
-                <h3>Node.js Hosting</h3>
-                <p>Deploy your bots and web apps with ultra-low latency and 99.9% uptime.</p>
-                <span class="price">Starting at $0.00</span>
-                <a href="#" class="buy-btn">Deploy Now</a>
-            </div>
-
-            <div class="service-card highlight">
-                <div class="card-icon">PY</div>
-                <h3>Python Hosting</h3>
-                <p>Perfect for heavy-duty AI bots, scripts, and automation with dedicated resources.</p>
-                <span class="price">Instant Setup</span>
-                <a href="#" class="buy-btn">Launch Bot</a>
-            </div>
-
-            <div class="service-card">
-                <div class="card-icon">MC</div>
-                <h3>Minecraft Servers</h3>
-                <p>Lag-free gaming experience with DDoS protection and NVMe SSD storage.</p>
-                <span class="price">Extreme Power</span>
-                <a href="#" class="buy-btn">Create Server</a>
-            </div>
+    <section id="services" class="services">
+        <div class="card">
+            <h3>Node.js</h3>
+            <p>Deploy your bots with 99.9% uptime and zero lag.</p>
+            <a href="#" class="btn">Deploy Now</a>
+        </div>
+        <div class="card">
+            <h3>Python</h3>
+            <p>Perfect for AI bots and automation scripts.</p>
+            <a href="#" class="btn">Launch Now</a>
+        </div>
+        <div class="card">
+            <h3>Minecraft</h3>
+            <p>High-performance gaming servers with DDoS protection.</p>
+            <a href="#" class="btn">Start Server</a>
         </div>
     </section>
 
-    <section class="live-stats">
-        <div class="stat-item">
-            <h4 id="nodes">12</h4>
-            <p>Active Nodes</p>
-        </div>
-        <div class="stat-item">
-            <h4 id="users">500+</h4>
-            <p>Happy Clients</p>
-        </div>
-        <div class="stat-item">
-            <h4 id="uptime">99.9%</h4>
-            <p>Global Uptime</p>
-        </div>
-    </section>
+    <div class="stats">
+        <div class="stat-item"><h2>1</h2><p>Active Nodes</p></div>
+        <div class="stat-item"><h2>500+</h2><p>Clients</p></div>
+        <div class="stat-item"><h2>99.9%</h2><p>Uptime</p></div>
+    </div>
 
     <footer>
-        <div class="footer-content">
-            <p>&copy; 2026 <span>ReaperXHosting</span>. All Rights Reserved.</p>
-            <div class="socials">
-                <a href="https://discord.gg/evpQe8HTWH">Discord</a>
-                <a href="#">Terms</a>
-                <a href="#">Privacy</a>
-            </div>
-        </div>
+        <p>&copy; 2026 ReaperXHosting. All Rights Reserved.</p>
     </footer>
-
 </body>
 </html>
