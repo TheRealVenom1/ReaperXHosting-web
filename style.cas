@@ -1,0 +1,197 @@
+:root {
+    --primary-red: #ff0000;
+    --dark-red: #8b0000;
+    --bg-black: #050505;
+    --card-bg: rgba(15, 15, 15, 0.95);
+    --text-main: #e0e0e0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-black);
+    background-image: url('https://i.ibb.co/M595QLsc/file-000000001eb0720a8d90c1f03fafcfd4.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: var(--text-main);
+    font-family: 'Rajdhani', sans-serif;
+}
+
+.overlay-gradient {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(0,0,0,0.6) 0%, rgba(5,5,5,1) 90%);
+    z-index: -1;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: rgba(0, 0, 0, 0.9);
+    border-bottom: 1px solid rgba(255, 0, 0, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+.logo span { color: var(--primary-red); text-shadow: 0 0 15px var(--primary-red); }
+
+.nav-links { display: flex; list-style: none; gap: 30px; }
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active { color: var(--primary-red); }
+
+.discord-link {
+    background: var(--primary-red);
+    padding: 8px 18px;
+    border-radius: 4px;
+    box-shadow: 0 0 10px var(--dark-red);
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.main-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 5rem;
+    letter-spacing: 5px;
+    color: #fff;
+    text-shadow: 0 0 20px var(--primary-red);
+    margin-bottom: 10px;
+}
+
+.subtitle { font-size: 1.4rem; color: #ccc; margin-bottom: 30px; max-width: 700px; }
+
+.btn-glow {
+    background: var(--primary-red);
+    color: #fff;
+    padding: 15px 40px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 2px;
+    box-shadow: 0 0 20px var(--primary-red);
+    transition: 0.4s;
+    display: inline-block;
+}
+
+.btn-glow:hover { transform: scale(1.05); box-shadow: 0 0 40px var(--primary-red); }
+
+.btn-outline {
+    border: 2px solid #fff;
+    color: #fff;
+    padding: 13px 38px;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Services Grid */
+.services-grid { padding: 100px 10%; background: rgba(5, 5, 5, 0.8); }
+
+.section-title {
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    background: var(--card-bg);
+    padding: 40px;
+    text-align: center;
+    border: 1px solid #222;
+    transition: 0.4s;
+    border-radius: 5px;
+}
+
+.service-card:hover {
+    border-color: var(--primary-red);
+    transform: translateY(-10px);
+}
+
+.card-icon {
+    font-size: 3rem;
+    color: var(--primary-red);
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.service-card h3 { font-family: 'Orbitron', sans-serif; margin-bottom: 15px; }
+
+.price { display: block; margin: 20px 0; font-size: 1.5rem; color: var(--primary-red); font-weight: bold; }
+
+.buy-btn {
+    display: block;
+    background: transparent;
+    border: 1px solid var(--primary-red);
+    color: #fff;
+    padding: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.buy-btn:hover { background: var(--primary-red); }
+
+/* Stats Bar */
+.live-stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 10%;
+    background: var(--primary-red);
+    color: #fff;
+    text-align: center;
+}
+
+.stat-item h4 { font-size: 2.5rem; font-family: 'Orbitron'; }
+
+footer {
+    padding: 50px 10%;
+    background: #000;
+    text-align: center;
+    border-top: 1px solid #222;
+}
+
+footer span { color: var(--primary-red); }
+
+.socials { margin-top: 15px; display: flex; justify-content: center; gap: 20px; }
+
+.socials a { color: #666; text-decoration: none; }
